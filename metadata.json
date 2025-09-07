@@ -1,0 +1,5 @@
+{
+  "name": "AL MUBEEN ELECTRICAL Billing Software",
+  "description": "A comprehensive billing and invoice management system designed for AL MUBEEN ELECTRICAL. This application allows for managing customers, products, and generating detailed invoices with PDF export and analytics.",
+  "requestFramePermissions": []
+}
